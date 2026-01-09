@@ -27,6 +27,12 @@ jobs:
       run: |
         python train_model.py
 
+    # 🔥 NEW STEP
+    - name: Start Flask API
+      run: |
+        nohup python app.py &
+        sleep 10
+
     - name: Run API Test
       run: |
         python tests/test_api.py
