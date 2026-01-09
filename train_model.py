@@ -1,6 +1,9 @@
 """
 Train ML Model with evaluation
 """
+import os
+
+os.makedirs("models", exist_ok=True)
 
 import pandas as pd
 import pickle
